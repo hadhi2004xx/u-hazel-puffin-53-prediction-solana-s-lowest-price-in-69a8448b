@@ -9,7 +9,7 @@ no randomness, no network, stdlib only.
 
 import os
 
-LINE = "SOL lowest $120: bids stack at the round-number level, wick then reclaim."
+LINE = "SOL bottoms at $120: bids stack at the round-number level, wick then reclaim."
 
 
 def main() -> None:

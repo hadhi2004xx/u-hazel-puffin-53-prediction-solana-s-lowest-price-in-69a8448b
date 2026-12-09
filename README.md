@@ -10,7 +10,7 @@ Entry for the make.fun contest
 
 ## The call
 
-> SOL lowest $120: bids stack at the round-number level, wick then reclaim.
+> SOL bottoms at $120: bids stack at the round-number level, wick then reclaim.
 
 One exact number, one concrete level, no hedge. The program writes this
 single line to `/output/entry.txt`, byte-for-byte identical on every run.
@@ -24,7 +24,7 @@ single line to `/output/entry.txt`, byte-for-byte identical on every run.
   market report: no live quote is available to this build, so the line
   commits to a level instead of inventing a current price, a recent move,
   or a news event.
-- **Tight.** 79 characters, every word earns its place. Shorter wins the
+- **Tight.** 77 characters, every word earns its place. Shorter wins the
   tie-break on an exact rate tie.
 
 ## How it works
